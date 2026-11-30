@@ -1,0 +1,18 @@
+{
+  "batch_id": "6031846a45980d26a81c",
+  "batch_name": "batch_008",
+  "origin": "pklot_train_simulation",
+  "mode": "TEST_ONLY_NO_PROMOTION",
+  "frames": 20,
+  "crops": 2000,
+  "class_counts": {
+    "Empty": 951,
+    "Occupied": 1049
+  },
+  "excluded_source_image_ids": [],
+  "sim_pointer": "simulation_batches/batch_008.dvc",
+  "confirmed_pointer": "confirmed_batches/batch_008.dvc",
+  "production_approved": false,
+  "sim_dvc_sha256": "fa1d8ba84a44a41bb19a86b421a8d0c46684c894d8d032baa90f755a050e6e27",
+  "online_dvc_sha256": "e25a648925c84296f995d6c426c7bcd9b1fab0c7d94081dbdaa62c44f0b840a7"
+}
