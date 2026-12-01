@@ -1,0 +1,6 @@
+outs:
+- md5: 151a273a00493f1d82bb1aa40fb4cafd.dir
+  size: 1897295
+  nfiles: 41
+  hash: md5
+  path: batch_009
