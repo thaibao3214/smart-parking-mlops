@@ -1,0 +1,6 @@
+outs:
+- md5: 8fa5e609d079821d9b5adde503d3f5f8.dir
+  size: 11358075
+  nfiles: 2020
+  hash: md5
+  path: batch_010
